@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/*
+ * Design system do Fuel (Inter, estilo Apple, raios 12 e pílula) com a paleta
+ * preto e verde do GYM (Figma App-Fuel, página "GYM — Rascunho").
+ * App só escuro.
+ */
+:root {
+  --c-bg: #000000;
+  --c-sup: #121412;
+  --c-tx: #f2f5f2;
+  --c-tx2: #9aa39b;
+  --c-bd: #242a25;
+  --c-acc: #22e06b;
+  --c-accsoft: #0e2a1a;
+  --c-onacc: #000000;
+  --c-err: #ff453a;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-sup: var(--c-sup);
+  --color-tx: var(--c-tx);
+  --color-tx2: var(--c-tx2);
+  --color-bd: var(--c-bd);
+  --color-acc: var(--c-acc);
+  --color-accsoft: var(--c-accsoft);
+  --color-onacc: var(--c-onacc);
+  --color-err: var(--c-err);
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  overscroll-behavior-y: none;
+  background: var(--c-bg);
+}
+body {
+  background: var(--c-bg);
+  color: var(--c-tx);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+input {
+  font: inherit;
+  color: inherit;
+}
+input::placeholder {
+  color: var(--c-tx2);
+  opacity: 0.7;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 16px);
+}
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top), 12px);
+}

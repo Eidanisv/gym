@@ -23,6 +23,6 @@ Next.js 15 (export estático) + React 19 + Tailwind 4 + zustand (persist em loca
 - Cores e tokens em `src/app/globals.css` (preto e verde, só escuro).
 
 ## Próximos passos
-- Publicar (repositório no GitHub + Pages), aguardando OK do Daniel.
+- Publicado em https://eidanisv.github.io/gym/ (repo Eidanisv/gym, deploy por push na main).
 - Editar a ficha dentro do app (hoje só pelo código).
 - Ajuste do tempo de descanso por exercício, se ele quiser.

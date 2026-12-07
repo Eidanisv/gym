@@ -25,14 +25,10 @@ export function DoneScreen({ sessionId }: { sessionId: string }) {
           <p className="mt-1 text-[14px] text-tx2">Bom trabalho! {fmtToday(new Date(session.finishedAt ?? Date.now()))}</p>
         </div>
 
-        <Card className="grid w-full grid-cols-3 px-2 py-4 text-center">
+        <Card className="grid w-full grid-cols-2 px-2 py-4 text-center">
           <div>
             <p className="text-[21px] font-semibold">{fmtDuration(st.duration)}</p>
             <p className="text-[12px] text-tx2">Duração</p>
-          </div>
-          <div>
-            <p className="text-[21px] font-semibold">{fmtKg(st.volume)} kg</p>
-            <p className="text-[12px] text-tx2">Volume</p>
           </div>
           <div>
             <p className="text-[21px] font-semibold">{st.series}</p>

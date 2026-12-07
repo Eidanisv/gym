@@ -91,7 +91,7 @@ export function HistoryScreen() {
                   <span className="text-right text-[12px] text-tx2">
                     {fmtDuration(st.duration)}
                     <br />
-                    {fmtKg(st.volume)} kg
+                    {st.series} {st.series === 1 ? "série" : "séries"}
                   </span>
                 </button>
                 {isOpen && (

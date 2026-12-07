@@ -10,7 +10,7 @@ Next.js 15 (export estático) + React 19 + Tailwind 4 + zustand (persist em loca
 - **Treino:** lista de exercícios com estados (feito, atual, a fazer), progresso, finalizar/descartar.
 - **Exercício:** kg e reps por série, tipo de cada série (Aquec., Reconh., Prep., Moderada, Leve, Válida, Falha, Back off), "Ficha", "Como fazer" (técnica total), "Última vez", adicionar série. A carga é pré-preenchida com a do último treino e passa para a próxima série ao concluir.
 - **Descanso:** cronômetro 02:30, ±30 s, sobrevive a recarregar a página, vibra e apita ao zerar, mantém a tela acesa.
-- **Treino concluído:** duração, volume, séries, recordes de carga.
+- **Treino concluído:** duração e séries, recordes de carga.
 - **Histórico:** gráfico de maior carga por exercício e treinos recentes (detalhe por série).
 - **Ficha:** os 5 treinos do PDF, backup e restauração.
 
